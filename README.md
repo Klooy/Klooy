@@ -28,8 +28,6 @@ Ingeniero de Sistemas enfocado en **Forward Deployed Engineering**: entiendo el 
 - 🐈‍⬛ **NEO**: asistente de escritorio con voz en tiempo real (Gemini Live), visión de pantalla y cámara, y más de 80 herramientas.
 - 🛍️ **Pasarela Store**: e-commerce de moda en producción, con pagos financiados por ADDI.
 
-<div align="center">
-
 ```typescript
 const michael = {
   role: "Ingeniero Full Stack · Forward Deployed Engineer",
@@ -50,8 +48,6 @@ const michael = {
   funFact: "Debug first, coffee later ☕",
 };
 ```
-
-</div>
 
 ---
 
