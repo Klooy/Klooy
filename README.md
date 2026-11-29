@@ -99,51 +99,6 @@ const michael = {
 
 ---
 
-## 💼 Proyectos destacados
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://urbman.tech"><img src="assets/projects/urbman.webp" alt="Tienda de URBMAN" width="100%"></a>
-      <h3>🛒 URBMAN <sub>· en producción</sub></h3>
-      <p>E-commerce multicategoría con pagos a crédito en línea, finanzas por pedido y un agente de IA con Gemini. Es un monorepo con tienda, panel y API propia.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Gemini</code></p>
-      <p><a href="https://urbman.tech"><b>Visitar tienda ↗</b></a> · 🔒 código privado</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://merkapital-alpha.vercel.app"><img src="assets/projects/merkapital.webp" alt="Panel de KashApp en escritorio y móvil" width="100%"></a>
-      <h3>🧾 Merkapital <sub>· KashApp</sub></h3>
-      <p>Punto de venta SaaS multi-negocio con ventas, inventario con variaciones, caja y reportes. Tiene cuatro roles y los datos de cada negocio aislados con RLS.</p>
-      <p><code>React 19</code> <code>Supabase</code> <code>PWA</code> <code>Recharts</code></p>
-      <p><a href="https://merkapital-alpha.vercel.app"><b>Ver demo ↗</b></a> · 🔒 código privado</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/neo.webp" alt="Interfaz holográfica de NEO" width="100%">
-      <h3>🐈‍⬛ NEO <sub>· asistente de escritorio</sub></h3>
-      <p>Asistente para Windows que conversa por voz en tiempo real, analiza la pantalla y la cámara, y delega el razonamiento pesado a Claude.</p>
-      <p><code>Python</code> <code>PyQt6</code> <code>Gemini Live</code> <code>Claude CLI</code></p>
-      <p>🔒 código privado</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://pasarela-store.vercel.app/"><img src="assets/projects/pasarela.webp" alt="Tienda de Pasarela Store" width="100%"></a>
-      <h3>🛍️ Pasarela Store <sub>· en producción</sub></h3>
-      <p>Tienda de calzado con pagos financiados por ADDI, inventario por talla y color, panel administrativo y SEO.</p>
-      <p><code>React</code> <code>Supabase</code> <code>Redux Toolkit</code> <code>ADDI</code></p>
-      <p><a href="https://pasarela-store.vercel.app/"><b>Visitar tienda ↗</b></a> · <a href="https://github.com/Klooy/PASARELA-STORE">Código</a></p>
-    </td>
-  </tr>
-</table>
-
-**Otros proyectos:**
-[Cúspide Store](https://github.com/Klooy/cuspide-store) (e-commerce React + Supabase) ·
-[CaféGest](https://github.com/Klooy/sistema-cafetera) (gestión cafetera) ·
-[Portfolio Desktop](https://github.com/Klooy/portfolio-desktop) ·
-[Klooy.Dev](https://github.com/Klooy/Myportfolio), mi portafolio con WebGL
-
----
-
 ## 📊 Estadísticas
 
 <div align="center">
