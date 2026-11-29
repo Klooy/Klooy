@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mishi-banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mishi-banner-light.svg">
-  <img alt="Mishi, un gato negro con gafas formado por teselas, junto a Michael Felipe Corrales: Full Stack y Forward Deployed Engineer" src="assets/mishi-banner-dark.svg" width="100%">
+  <img alt="Mishi, un gato negro con gafas formado por teselas que se transforma en el logo MC Klooy.Dev, junto a Michael Felipe Corrales: Full Stack y Forward Deployed Engineer" src="assets/mishi-banner-dark.svg" width="100%">
 </picture>
 
 <br>
